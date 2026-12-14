@@ -1,0 +1,174 @@
+/* 1. Style général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf8f5;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2.2rem;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* 2. Structure et aération du tableau */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Fusionne les bordures pour un rendu propre */
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden; /* Permet d'arrondir les coins du tableau */
+}
+
+/* En-tête principal des colonnes (Image, Nom du plat, Description, Prix) */
+thead th {
+    background-color: #e67e22;
+    color: #ffffff;
+    text-align: left;
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 3. Style spécifique des titres de section (Entrées, Plats principaux, Desserts) */
+tbody th[colspan="4"] {
+    background-color: #f3e9dc;
+    color: #b85d19;
+    text-align: left;
+    padding: 1rem 1.2rem;
+    font-size: 1.25rem;
+    border-top: 2px solid #e67e22;
+    border-bottom: 1px solid #e0d5c7;
+}
+
+/* 4. Aération et style des lignes de plats */
+td {
+    padding: 1.2rem; /* Ajoute beaucoup d'espace intérieur autour du texte */
+    border-bottom: 1px solid #eeeeee;
+    vertical-align: middle; /* Centre verticalement le texte par rapport à l'image */
+}
+
+/* Effet subtil au survol d'un plat */
+tbody tr:hover {
+    background-color: #fffaf4;
+}
+
+/* 5. Mise en forme des colonnes spécifiques */
+/* Colonne Image */
+td img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover; /* Évite de déformer la photo si elle n'est pas carrée */
+    border-radius: 8px;
+    display: block;
+}
+
+/* Colonne Nom du plat (2e colonne) */
+td:nth-child(2) {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: #2c3e50;
+    width: 22%;
+}
+
+/* Colonne Description (3e colonne) */
+td:nth-child(3) {
+    color: #555555;
+    width: 48%;
+}
+
+/* Colonne Prix (4e colonne) */
+td:nth-child(4) {
+    font-weight: bold;
+    color: #27ae60;
+    white-space: nowrap; /* Empêche le prix (ex: 4 500 FCFA) de se couper sur 2 lignes */
+    text-align: right;
+    width: 15%;
+}
+
+/* Aligner aussi l'en-tête "Prix" à droite pour correspondre aux chiffres */
+thead th:last-child {
+    text-align: right;
+}
+
+/* 6. Pied de page */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #777777;
+    font-size: 0.9rem;
+}
+/* 6. Pied de page complet */
+footer {
+    background-color: #2c3e50; /* Même fond sombre que le header pour équilibrer la page */
+    color: #ecf0f1;
+    text-align: center;
+    padding: 3rem 1rem 2rem 1rem;
+    margin-top: 4rem; /* Crée un bel espace entre le tableau du menu et le footer */
+    border-top: 4px solid #e67e22; /* Rappel de la couleur orange du menu */
+}
+
+footer p:first-child {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 1.2rem 0;
+    color: #ffffff;
+}
+
+/* Mise en forme des liens réseaux sociaux */
+.social-links {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 2rem auto;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 0.6rem 1.3rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.25s ease;
+}
+
+.social-links a:hover {
+    background-color: #e67e22;
+    border-color: #e67e22;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Ligne de copyright tout en bas */
+footer p:last-child {
+    margin: 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.85rem;
+    color: #bdc3c7;
+}
